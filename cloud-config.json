@@ -1,8 +1,8 @@
 {
   "ok": true,
   "platform": "github-pages",
-  "configured": false,
-  "url": "",
-  "anonKey": "",
+  "configured": true,
+  "url": "https://uxywlhmaqwhksnwovlik.supabase.co",
+  "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InV4eXdsaG1hcXdoa3Nud292bGlrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg2Njk0MTIsImV4cCI6MjExNDI0NTQxMn0.j6ch7O7MzD6dm-ztcJhjr8MpuOTo4h3T2X1RDmK3JbU",
   "workspaceId": "boutique-issa-2"
 }

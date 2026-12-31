@@ -583,7 +583,7 @@
               <form id="set-supabase-form" class="stack-sm">
                 <div class="form-group">
                   <label class="form-label">URL du Projet Supabase (Project URL)</label>
-                  <input type="url" class="input mono" id="sb-url" name="url" placeholder="https://xxxxxxxxxxxx.supabase.co" value="${F.esc(savedCfg.url || effCfg.url || '')}" required />
+                  <input type="url" class="input mono" id="sb-url" name="url" placeholder="https://xxxxxxxxxxxx.supabase.co" value="${F.esc(savedCfg.url || effCfg.url || 'https://uxywlhmaqwhksnwovlik.supabase.co')}" required />
                 </div>
                 <div class="form-group">
                   <label class="form-label">Clé Publique Supabase (anon key)</label>
